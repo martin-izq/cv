@@ -3,11 +3,11 @@
     "lang": "es"
   },
   "header": {
-    "subtitle": "Ingeniero en Computación & líder técnico"
+    "subtitle": "Ingeniero en Computación & Líder Técnico"
   },
   "profile": {
     "title": "Perfil Profesional",
-    "text": "Ingeniero en Computación y Líder técnico con más de 10 años de experiencia en sistemas de alta criticidad. Especialista en Golang, Java, Microservicios y Arquitectura de software con experiencia consolidada en Totalcoin, Mercado Libre, Sovos y Globant."
+    "text": "Ingeniero en Computación y Líder Técnico con más de 10 años de experiencia en sistemas de alta criticidad. Especialista en Golang, Java, C#, Microservicios y Arquitectura de software con experiencia consolidada en Totalcoin, Mercado Libre, Sovos y Globant."
   },
   "cv": {
     "label": "Descargar CV (PDF)",
@@ -18,9 +18,10 @@
     "jobs": [
       {
         "company": "Totalcoin",
-        "role": "Technical Leader",
+        "role": "Líder Técnico",
         "date": "Mar 2026 — Actualidad",
         "tasks": [
+          "Diseño y desarrollo de servicios críticos en C#.",
           "Liderazgo técnico del equipo de desarrollo, definiendo arquitectura y estándares de ingeniería.",
           "Diseño de sistemas distribuidos escalables y toma de decisiones técnicas clave.",
           "Mentoría del equipo y promoción de buenas prácticas.",
@@ -33,6 +34,7 @@
         "date": "Nov 2021 — Mar 2026",
         "tasks": [
           "Diseño y desarrollo de servicios back-end críticos en Golang para la unidad de Credits.",
+          "Implementación de arquitecturas de microservicios con alto volumen transaccional.",
           "Implementación de tableros en Datadog y patrones de logging en ELK Stack (99.9% uptime).",
           "Liderazgo de pagos proactivos en Brasil y preparación para auditorías de Banxico.",
           "Mentoría y concientización sobre seguridad informática (Security Guardians)."
@@ -73,14 +75,24 @@
   "skills": {
     "title": "Habilidades Técnicas",
     "items": [
-      { "title": "Core", "content": "Golang, Java, Spring, APIs REST, Docker, Linux" },
-      { "title": "DevOps", "content": "CI/CD, Jenkins, Datadog, ELK Stack, Microservicios" },
-      { "title": "Datos", "content": "MySQL, NoSQL, Oracle" }
+      {
+        "title": "Core",
+        "content": "Golang, Java, C#, Spring, APIs REST, Docker, Linux"
+      },
+      {
+        "title": "DevOps",
+        "content": "CI/CD, Jenkins, Datadog, ELK Stack, Microservicios"
+      },
+      {
+        "title": "Datos",
+        "content": "MySQL, NoSQL, Oracle"
+      }
     ]
   },
   "education": {
     "title": "Educación e Idiomas",
-    "content": "<p><strong>Ingeniería en Computación</strong> — Universidad Nacional de Tucumán</p><p><strong>Técnico Electrónico</strong> — Instituto Técnico Lorenzo Massa</p><p>Español: Nativo | Inglés: Intermedio</p>"
+    "content": "<p><strong>Ingeniería en Computación</strong> — Universidad Nacional de Tucumán</p><p><strong>Técnico Electrónico</strong> — Instituto Técnico Lorenzo Massa</p><p>Español: Nativo | Inglés: B2 (intermedio alto)</p>"
   },
-  "footer": "© 2025 Martín Izquierdo — Tucumán, Argentina"
+  "footer": "Martín Izquierdo — Tucumán, Argentina",
+  "resumeLink": "CV en texto plano (ATS)"
 }

@@ -3,11 +3,11 @@
     "lang": "en"
   },
   "header": {
-    "subtitle": "Computer Engineer & technical leader"
+    "subtitle": "Computer Engineer & Technical Leader"
   },
   "profile": {
     "title": "Professional Profile",
-    "text": "Computer Engineer and Technical leader with over 10 years of experience in high-criticality systems. Expert in Golang, Java, Microservices, and Software Architecture with consolidated experience at Totalcoin, Mercado Libre, Sovos, and Globant."
+    "text": "Computer Engineer and Technical Leader with over 10 years of experience in high-criticality systems. Expert in Golang, Java, C#, Microservices, and Software Architecture with consolidated experience at Totalcoin, Mercado Libre, Sovos, and Globant."
   },
   "cv": {
     "label": "Download CV (PDF)",
@@ -21,6 +21,7 @@
         "role": "Technical Leader",
         "date": "Mar 2026 — Present",
         "tasks": [
+          "Design and development of critical services in C#.",
           "Technical leadership of the development team, defining architecture and engineering standards.",
           "Design of scalable distributed systems and key technical decision-making.",
           "Team mentorship and promotion of best practices.",
@@ -33,6 +34,7 @@
         "date": "Nov 2021 — Mar 2026",
         "tasks": [
           "Design and development of critical back-end services in Golang for the Credits business unit.",
+          "Implementation of microservices architectures supporting high transaction volumes.",
           "Implementation of Datadog dashboards and ELK Stack logging, ensuring 99.9% uptime.",
           "Leading proactive payment initiatives for Brazil and preparing architecture for Banxico audits.",
           "Cybersecurity mentorship as part of the Security Guardians team."
@@ -73,14 +75,24 @@
   "skills": {
     "title": "Technical Skills",
     "items": [
-      { "title": "Core", "content": "Golang, Java, Spring, REST APIs, Docker, Linux" },
-      { "title": "DevOps", "content": "CI/CD, Jenkins, Datadog, ELK Stack, Microservices" },
-      { "title": "Data", "content": "MySQL, NoSQL, Oracle" }
+      {
+        "title": "Core",
+        "content": "Golang, Java, C#, Spring, REST APIs, Docker, Linux"
+      },
+      {
+        "title": "DevOps",
+        "content": "CI/CD, Jenkins, Datadog, ELK Stack, Microservices"
+      },
+      {
+        "title": "Data",
+        "content": "MySQL, NoSQL, Oracle"
+      }
     ]
   },
   "education": {
     "title": "Education & Languages",
-    "content": "<p><strong>Computer Engineering</strong> — Universidad Nacional de Tucumán</p><p><strong>Electronic Technician</strong> — Instituto Técnico Lorenzo Massa</p><p>Spanish: Native | English: Intermediate</p>"
+    "content": "<p><strong>Computer Engineering</strong> — Universidad Nacional de Tucumán</p><p><strong>Electronic Technician</strong> — Instituto Técnico Lorenzo Massa</p><p>Spanish: Native | English: B2 (Upper-intermediate)</p>"
   },
-  "footer": "© 2025 Martín Izquierdo — Tucumán, Argentina"
+  "footer": "Martín Izquierdo — Tucumán, Argentina",
+  "resumeLink": "Plain-text resume (ATS)"
 }
