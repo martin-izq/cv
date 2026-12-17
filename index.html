@@ -3,17 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Martín Izquierdo | Resume</title>
+  <title>Martín Izquierdo — Technical Leader | Golang, Java, Microservices</title>
+  <meta name="description" content="Computer Engineer and Technical Leader with 10+ years of experience in high-criticality systems: Golang, Java, C#, microservices and software architecture." />
+  <link rel="canonical" href="https://martin-izq.github.io/portfolio/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Martín Izquierdo — Technical Leader" />
+  <meta property="og:description" content="Computer Engineer and Technical Leader with 10+ years of experience in high-criticality systems." />
+  <meta property="og:url" content="https://martin-izq.github.io/portfolio/" />
+  <meta property="og:image" content="https://martin-izq.github.io/portfolio/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Martín Izquierdo",
+    "jobTitle": "Technical Leader",
+    "url": "https://martin-izq.github.io/portfolio/",
+    "email": "mailto:pmartin.izq@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Yerba Buena", "addressRegion": "Tucumán", "addressCountry": "AR" },
+    "alumniOf": "Universidad Nacional de Tucumán",
+    "sameAs": ["https://linkedin.com/in/martin-izquierdo", "https://github.com/martin-izq"]
+  }
+  </script>
 
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="stylesheet" href="style.css" />
-    <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
 
-  <div class="lang-switcher">
-    <button id="btn-en">EN</button>
-    <button id="btn-es">ES</button>
+  <div class="lang-switcher" role="group" aria-label="Language / Idioma">
+    <button id="btn-en" aria-pressed="true">EN</button>
+    <button id="btn-es" aria-pressed="false">ES</button>
   </div>
 
   <main class="content container">
@@ -22,14 +47,17 @@
 
       <!-- Fallback content (JS will hydrate) -->
       <p class="subtitle" id="header-subtitle">
-        Technical leader
+        Computer Engineer &amp; Technical Leader
       </p>
 
       <nav class="contact-links">
-        <span>📍 Yerba Buena, Tucumán, Argentina</span>
+        <span><span aria-hidden="true">📍</span> Yerba Buena, Tucumán, Argentina</span>
         <a href="mailto:pmartin.izq@gmail.com">pmartin.izq@gmail.com</a>
         <a href="https://linkedin.com/in/martin-izquierdo" target="_blank" rel="noopener">
           LinkedIn
+        </a>
+        <a href="https://github.com/martin-izq" target="_blank" rel="noopener">
+          GitHub
         </a>
       </nav>
     </header>
@@ -37,12 +65,12 @@
     <section class="bio">
       <h2 id="title-bio">Professional Profile</h2>
       <p id="text-bio">
-        Computer Engineer and technical leader with over 10 years of experience
+        Computer Engineer and Technical Leader with over 10 years of experience
         in high-criticality systems.
       </p>
 
       <div class="cta">
-        <a id="cv-download" class="btn" href="#" download>
+        <a id="cv-download" class="btn" href="assets/Martin-Izquierdo-CV-EN.pdf" download>
           Download CV
         </a>
       </div>
@@ -64,8 +92,8 @@
     </section>
 
     <footer>
-      <span id="footer-text">© 2025 Martín Izquierdo — Tucumán, Argentina</span>
-      <a href="resume.html" class="visually-hidden">ATS-friendly resume</a>
+      <p>© <span id="footer-year">2026</span> <span id="footer-text">Martín Izquierdo — Tucumán, Argentina</span></p>
+      <a id="resume-link" href="resume.html">Plain-text resume (ATS)</a>
     </footer>
   </main>
 

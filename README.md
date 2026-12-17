@@ -23,7 +23,10 @@ The project intentionally avoids heavy frameworks to emphasize clean architectur
 ├── style.css           # Style
 ├── data
 │   ├── resume.en.json  # English version of resume in JSON
-│   ├── resume.es.json  # Spanish version of resume in JSON
+│   └── resume.es.json  # Spanish version of resume in JSON
 └── assets
-    └── logo.svg        # M logo
+    ├── logo.svg        # M logo
+    ├── og-image.png    # Link preview image (Open Graph, 1200x630)
+    ├── Martin-Izquierdo-CV-EN.pdf
+    └── Martin-Izquierdo-CV-ES.pdf
 ```

@@ -10,8 +10,17 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  loadResume(DEFAULT_LANG);
+  loadResume(initialLang());
 });
+
+// Priority: ?lang= in URL > saved choice > browser language > default.
+function initialLang() {
+  const fromUrl = new URLSearchParams(location.search).get("lang");
+  let saved = null;
+  try { saved = localStorage.getItem("lang"); } catch {}
+  const fromBrowser = (navigator.language || "").slice(0, 2);
+  return [fromUrl, saved, fromBrowser].find(l => SUPPORTED_LANGS.includes(l)) || DEFAULT_LANG;
+}
 
 async function loadResume(lang) {
   if (!SUPPORTED_LANGS.includes(lang)) lang = DEFAULT_LANG;
@@ -32,7 +41,8 @@ async function loadResume(lang) {
   }
 
   document.documentElement.lang = lang;
-  
+  try { localStorage.setItem("lang", lang); } catch {}
+
   renderResume(data);
   toggleLangButtons(lang);
 }
@@ -45,7 +55,8 @@ function renderResume(data) {
     "title-exp": data.experience?.title,
     "title-skills": data.skills?.title,
     "title-edu": data.education?.title,
-    "footer-text": data.footer
+    "footer-text": data.footer,
+    "resume-link": data.resumeLink
   };
 
   Object.entries(textUpdates).forEach(([id, value]) => {
@@ -58,6 +69,9 @@ function renderResume(data) {
     cv.textContent = data.cv.label;
     cv.href = data.cv.file;
   }
+
+  const year = document.getElementById("footer-year");
+  if (year) year.textContent = new Date().getFullYear();
 
   renderSection("experience-container", data.experience?.jobs, renderJobs);
   renderSection("skills-container", data.skills?.items, renderSkills);
@@ -98,6 +112,8 @@ function renderSkills(items) {
 
 function toggleLangButtons(lang) {
   document.querySelectorAll(".lang-switcher button").forEach(btn => {
-    btn.classList.toggle("active", btn.id === `btn-${lang}`);
+    const active = btn.id === `btn-${lang}`;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", active);
   });
 }

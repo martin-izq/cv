@@ -84,7 +84,7 @@ h2 {
     font-size: 0.85rem;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #999;
+    color: #767676;
     border-bottom: 1px solid var(--border);
 }
 
@@ -112,7 +112,7 @@ h2 {
 
 .date {
     font-size: 0.85rem;
-    color: #999;
+    color: #767676;
 }
 
 ul {
@@ -157,7 +157,11 @@ footer {
     margin: 100px 0 50px;
     text-align: center;
     font-size: 0.8rem;
-    color: #ccc;
+    color: #767676;
+}
+
+footer a {
+    color: inherit;
 }
 
 #experience-container:empty,
@@ -173,16 +177,4 @@ footer {
     .job-header {
         flex-direction: column;
     }
-}
-
-.visually-hidden {
-    position: absolute !important;
-    width: 1px !important;
-    height: 1px !important;
-    padding: 0 !important;
-    margin: -1px !important;
-    overflow: hidden !important;
-    clip: rect(0, 0, 0, 0) !important;
-    white-space: nowrap !important;
-    border: 0 !important;
 }
