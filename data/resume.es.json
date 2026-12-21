@@ -7,7 +7,7 @@
   },
   "profile": {
     "title": "Perfil Profesional",
-    "text": "Ingeniero en Computación y Líder Técnico con más de 10 años de experiencia en sistemas de alta criticidad. Especialista en Golang, Java, C#, Microservicios y Arquitectura de software con experiencia consolidada en Totalcoin, Mercado Libre, Sovos y Globant."
+    "text": "Ingeniero en Computación y Líder Técnico con más de 10 años de experiencia en sistemas de alta criticidad. Especialista en Golang, Java, C#, Microservicios y Arquitectura de software con experiencia consolidada en Totalcoin, Mercado Libre, Sovos y Globant. Experiencia en el diseño de servicios basados en LLM y en la adopción de herramientas de IA en equipos de desarrollo."
   },
   "cv": {
     "label": "Descargar CV (PDF)",
@@ -22,6 +22,8 @@
         "date": "Mar 2026 — Actualidad",
         "tasks": [
           "Diseño y desarrollo de servicios críticos en C#.",
+          "Diseño, liderazgo e implementación de un servicio de IA en producción que extrae datos estructurados de cualquier tipo de documento a partir de un schema configurable, con integración a múltiples proveedores de LLM (Anthropic, OpenAI, Gemini).",
+          "Impulso de la adopción y estandarización de herramientas de IA para desarrollo (Claude Code) en el equipo, con reuniones semanales sobre uso y configuración.",
           "Liderazgo técnico del equipo de desarrollo, definiendo arquitectura y estándares de ingeniería.",
           "Diseño de sistemas distribuidos escalables y toma de decisiones técnicas clave.",
           "Mentoría del equipo y promoción de buenas prácticas.",
@@ -37,7 +39,8 @@
           "Implementación de arquitecturas de microservicios con alto volumen transaccional.",
           "Implementación de tableros en Datadog y patrones de logging en ELK Stack (99.9% uptime).",
           "Liderazgo de pagos proactivos en Brasil y preparación para auditorías de Banxico.",
-          "Mentoría y concientización sobre seguridad informática (Security Guardians)."
+          "Mentoría y concientización sobre seguridad informática (Security Guardians).",
+          "Uso de herramientas de desarrollo asistido por IA (Claude Code, Cursor, GitHub Copilot) en el flujo de trabajo."
         ]
       },
       {
@@ -86,6 +89,10 @@
       {
         "title": "Datos",
         "content": "MySQL, NoSQL, Oracle"
+      },
+      {
+        "title": "IA",
+        "content": "Integración de LLM (Anthropic, OpenAI, Gemini), extracción de datos estructurados de documentos, Claude Code, Cursor, GitHub Copilot"
       }
     ]
   },
