@@ -7,7 +7,7 @@
   },
   "profile": {
     "title": "Professional Profile",
-    "text": "Computer Engineer and Technical Leader with over 10 years of experience in high-criticality systems. Expert in Golang, Java, C#, Microservices, and Software Architecture with consolidated experience at Totalcoin, Mercado Libre, Sovos, and Globant."
+    "text": "Computer Engineer and Technical Leader with over 10 years of experience in high-criticality systems. Expert in Golang, Java, C#, Microservices, and Software Architecture with consolidated experience at Totalcoin, Mercado Libre, Sovos, and Globant. Experience designing LLM-based services and leading the adoption of AI tools in development teams."
   },
   "cv": {
     "label": "Download CV (PDF)",
@@ -22,6 +22,8 @@
         "date": "Mar 2026 — Present",
         "tasks": [
           "Design and development of critical services in C#.",
+          "Designed, led, and implemented an AI service, now in production, that extracts structured data from any type of document based on a configurable schema, with multi-provider LLM integration (Anthropic, OpenAI, Gemini).",
+          "Drove the team's adoption and standardization of AI development tools (Claude Code), running weekly sessions on usage and configuration.",
           "Technical leadership of the development team, defining architecture and engineering standards.",
           "Design of scalable distributed systems and key technical decision-making.",
           "Team mentorship and promotion of best practices.",
@@ -37,7 +39,8 @@
           "Implementation of microservices architectures supporting high transaction volumes.",
           "Implementation of Datadog dashboards and ELK Stack logging, ensuring 99.9% uptime.",
           "Leading proactive payment initiatives for Brazil and preparing architecture for Banxico audits.",
-          "Cybersecurity mentorship as part of the Security Guardians team."
+          "Cybersecurity mentorship as part of the Security Guardians team.",
+          "Used AI-assisted development tools (Claude Code, Cursor, GitHub Copilot) in the development workflow."
         ]
       },
       {
@@ -86,6 +89,10 @@
       {
         "title": "Data",
         "content": "MySQL, NoSQL, Oracle"
+      },
+      {
+        "title": "AI",
+        "content": "LLM integration (Anthropic, OpenAI, Gemini), structured document data extraction, Claude Code, Cursor, GitHub Copilot"
       }
     ]
   },
